@@ -1,0 +1,87 @@
+{
+  "repo": {
+    "timestamp": 1795832164000
+  },
+  "packages": {
+    "com.secretnarwhal.phoneagent": {
+      "metadata": {
+        "lastUpdated": 1795832150000,
+        "name": {
+          "en-US": "phoneAgent"
+        },
+        "description": {
+          "en-US": "<p>Your phone is an ARM64 Linux computer that spends most of its day running chat apps. phoneAgent gives it a real job: it unpacks Alpine or Debian Linux inside the app and opens a terminal where <b>Claude Code</b>, <b>Codex</b>, and <b>OpenCode</b> can read your code, edit files, run the tests, and tell you what broke. You don't need root, Termux, or a computer.</p>\n\n<p>Ask an agent to fix a failing test while you're on the bus, then put the phone away. Sessions run in a foreground service, so they keep working with the screen off, and phoneAgent sends a notification when an agent finishes or needs an answer from you.</p>\n\n<p>The interface follows Material 3 and takes its colors from your wallpaper.</p>\n\n<p><b>What you get</b></p>\n<ul>\n<li><b>Coding agents in one tap.</b> Pick an agent and phoneAgent installs it the first time you open it, with the installer output right there in the terminal. You sign in inside each CLI; phoneAgent never sees your provider credentials.</li>\n<li><b>A real Linux shell.</b> Alpine (or Debian, for programs that need glibc) comes from a pinned rootfs whose SHA-256 digest is checked before anything is unpacked, and git, curl, ripgrep, Python, and Node are installed on demand. npm test, pytest, and a static ffmpeg build all run the way they would on a server.</li>\n<li><b>A terminal you can use with your thumbs.</b> Swipe typing works, links open with a tap, and a key bar above the keyboard adds Esc, Tab, arrows, paste, and one-shot Ctrl and Alt.</li>\n<li><b>Your projects.</b> Create a folder, clone any HTTPS or SSH Git URL, or sign in to GitHub and pick one of your repositories.</li>\n<li><b>Up to four sessions at once</b>, say Claude Code in one project and Codex in another, each with its own notification.</li>\n<li><b>A file browser</b> for checking what the agents changed, with text previews and a button that copies any folder to your Downloads.</li>\n<li><b>A lock.</b> An optional password protects the app, and the workspace locks itself after 15 minutes in the background.</li>\n<li><b>Optional USB access from a computer.</b> Pair the open-source phoneagent command-line tool to get an SSH shell on the phone, copy files, forward ports, or run one command on several phones. It's off by default, listens only on the phone's loopback (reached through adb), and accepts only computers paired with your phoneAgent password.</li>\n</ul>\n\n<p><b>Things to know</b></p>\n<ul>\n<li>phoneAgent needs an ARM64 (arm64-v8a) phone running Android 7.0 or newer.</li>\n<li>The Linux distribution, its packages, and the agents download from their upstream servers when you first use them; mirrors are available in Settings for networks that can't reach those servers. Claude Code and Codex need accounts with their providers. Claude Code is proprietary, while Codex (Apache-2.0), OpenCode, and the shell are free software.</li>\n<li>Android's app sandbox is the only security boundary. PRoot emulates user IDs but gives no kernel isolation, so don't run code you don't trust.</li>\n</ul>\n"
+        }
+      },
+      "versions": {
+        "13cf1e3c6b71c18a8753326966dfd2c470e266e3a0e1502e0a67a7d085f703b8": {
+          "added": 1795832150000,
+          "file": {
+            "name": "/com.secretnarwhal.phoneagent_12.apk",
+            "sha256": "13cf1e3c6b71c18a8753326966dfd2c470e266e3a0e1502e0a67a7d085f703b8",
+            "size": 11978628
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.4.0",
+            "versionCode": 12,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "932114dd5e088e4783859790c0bc40b09d5ce45ddaf6601a3ee6c0b8512c22f4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.SYSTEM_ALERT_WINDOW"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "com.secretnarwhal.phoneagent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <fdroid>
-	<repo icon="icon.png" name="PhoneAgent" pubkey="308204ea308202d2a003020102020900fff1584acc7b31d1300d06092a864886f70d01010b050030223120301e0603550403131750686f6e654167656e7420462d44726f6964207265706f3020170d3236313132373232353930365a180f32303534303431343232353930365a30223120301e0603550403131750686f6e654167656e7420462d44726f6964207265706f30820222300d06092a864886f70d01010105000382020f003082020a0282020100bc37b8e12a424c8503460663d946bf02d9d7275924d6ebb16d257d142c9fdc384771c73cbc8f48f03371757c99dd2216d88444639557679207c0000d861d8aa3f36d202ce4a30db93a19640fa02b203a30984cb44ab24f67d796f0d164315e849f2d4fbe3720eba2b746f8756fe5ea3fe219427f3e31b2dc9c0af043dbab05b3fc92d9cc04e959b3699835e3384fa7d4de9bee48b0f85d99caa842104a4b0d07728e4ee365bb8d87eea5c62de0f50e4dbf733b97252e39deb3b05e2a8024555f29b7f91ca2d5e1306e0dfeb1dff552bc8fceda3e9a58418d9122897fc93f02383da05a7c6402280a5b594b2a6a7b840a49b535580397379a0809a539b5e207402c2cc17e2b1aa1b29f316a32bf208e44ae63decf99edb34e25803e40c13302833f53f69ab752e881857fd3579e715abf698672bc10089d367809dce10db44d3fdb9d4f9ddcfd4643643e1079ba039470d4211cada364b425955556de1db8f1d3df9390685b75bd3fbb91b61e605099cc66e85ee77415d1900e304d321d7adfa412593155b01716f9bb5014acf8a03344ff496cbf7c3b40ab3e9a4dfaa9f78be1cc6c81687d8993aab39a461f1a4f407eb8269acd9fda16561a901e53febb0ed778e95e057c1151628cfe2eec8a09f6bbe24866431b2f98bfc1e98f884a5e6deacd456038255092e3a851f26c28d819ee2eb7ed8277c3cce0a03cfd314da7950b0203010001a321301f301d0603551d0e041604143de2b28a57593efeb10eb86a14aba30cf142dfa6300d06092a864886f70d01010b05000382020100506ff454bccce696db99f1d47c4f4b8bdece9e807e30cfce49d4d221473d05da70884da699bc5dc9a8eeda18a85a8bb6b583cfd7f774b48b539eadcaa2cd6f574a36589f9530b3b6ba89568ed0dfb4774ebb6c44849dba24f1fbf8c78ff3c488561c1df32211511c234b4e776f73ed9181305ab59b56316eeff940f3fd59f9a194e3b727c3619ae511f5ef83554852a9bfafbbd555bd53950657ebc261a97b236897016d22d92b923a93557ba21acc594ee0b44a443c66a1d4cb51ce76fa8829b9558c0d9faac2857fd814a97396e982b9f9ca9d2195a6473c0b9fe264b0945283e9a6a0d0134729ad2f0c91d33da7a11b8a3d86ad591d4809a81a0bde720f3ea18db899f2c8f6aa892d49823a044a9be2db92415f5b5bdbe23f1449abe7c94ef0fdfb20aac23000b663d4f7cf9a393cb778ec2c26f7975eac17fa9167bcd28d171e6da1917d25710b5d023f626208fc53e80f8d4344bed3bd35ec2e33fd1995ef2ddc466fd9d909e6dd37fee614adc9b2fcd97944334d3afd4776fc80dc68c70866910e06ebb3a76c2573234b4e2192fb90c93b7d655fe768b2ba92ff72cf829405a319f100b9a2a2f9c314a7d82e60176e04f639645422229af1e7b52b8fdf8c904676c094c838ab568c2d18b5024280b2beabe9a41871b12dd740d6163945b6b506408e8a4d5f6e099ff53bd17d95050f88bafb17f95ad2316072f9cc6e9f" timestamp="1795822055" url="https://secretnarwhal.github.io/phoneagent-fdroid/repo" version="20002">
+	<repo icon="icon.png" name="PhoneAgent" pubkey="308204ea308202d2a003020102020900fff1584acc7b31d1300d06092a864886f70d01010b050030223120301e0603550403131750686f6e654167656e7420462d44726f6964207265706f3020170d3236313132373232353930365a180f32303534303431343232353930365a30223120301e0603550403131750686f6e654167656e7420462d44726f6964207265706f30820222300d06092a864886f70d01010105000382020f003082020a0282020100bc37b8e12a424c8503460663d946bf02d9d7275924d6ebb16d257d142c9fdc384771c73cbc8f48f03371757c99dd2216d88444639557679207c0000d861d8aa3f36d202ce4a30db93a19640fa02b203a30984cb44ab24f67d796f0d164315e849f2d4fbe3720eba2b746f8756fe5ea3fe219427f3e31b2dc9c0af043dbab05b3fc92d9cc04e959b3699835e3384fa7d4de9bee48b0f85d99caa842104a4b0d07728e4ee365bb8d87eea5c62de0f50e4dbf733b97252e39deb3b05e2a8024555f29b7f91ca2d5e1306e0dfeb1dff552bc8fceda3e9a58418d9122897fc93f02383da05a7c6402280a5b594b2a6a7b840a49b535580397379a0809a539b5e207402c2cc17e2b1aa1b29f316a32bf208e44ae63decf99edb34e25803e40c13302833f53f69ab752e881857fd3579e715abf698672bc10089d367809dce10db44d3fdb9d4f9ddcfd4643643e1079ba039470d4211cada364b425955556de1db8f1d3df9390685b75bd3fbb91b61e605099cc66e85ee77415d1900e304d321d7adfa412593155b01716f9bb5014acf8a03344ff496cbf7c3b40ab3e9a4dfaa9f78be1cc6c81687d8993aab39a461f1a4f407eb8269acd9fda16561a901e53febb0ed778e95e057c1151628cfe2eec8a09f6bbe24866431b2f98bfc1e98f884a5e6deacd456038255092e3a851f26c28d819ee2eb7ed8277c3cce0a03cfd314da7950b0203010001a321301f301d0603551d0e041604143de2b28a57593efeb10eb86a14aba30cf142dfa6300d06092a864886f70d01010b05000382020100506ff454bccce696db99f1d47c4f4b8bdece9e807e30cfce49d4d221473d05da70884da699bc5dc9a8eeda18a85a8bb6b583cfd7f774b48b539eadcaa2cd6f574a36589f9530b3b6ba89568ed0dfb4774ebb6c44849dba24f1fbf8c78ff3c488561c1df32211511c234b4e776f73ed9181305ab59b56316eeff940f3fd59f9a194e3b727c3619ae511f5ef83554852a9bfafbbd555bd53950657ebc261a97b236897016d22d92b923a93557ba21acc594ee0b44a443c66a1d4cb51ce76fa8829b9558c0d9faac2857fd814a97396e982b9f9ca9d2195a6473c0b9fe264b0945283e9a6a0d0134729ad2f0c91d33da7a11b8a3d86ad591d4809a81a0bde720f3ea18db899f2c8f6aa892d49823a044a9be2db92415f5b5bdbe23f1449abe7c94ef0fdfb20aac23000b663d4f7cf9a393cb778ec2c26f7975eac17fa9167bcd28d171e6da1917d25710b5d023f626208fc53e80f8d4344bed3bd35ec2e33fd1995ef2ddc466fd9d909e6dd37fee614adc9b2fcd97944334d3afd4776fc80dc68c70866910e06ebb3a76c2573234b4e2192fb90c93b7d655fe768b2ba92ff72cf829405a319f100b9a2a2f9c314a7d82e60176e04f639645422229af1e7b52b8fdf8c904676c094c838ab568c2d18b5024280b2beabe9a41871b12dd740d6163945b6b506408e8a4d5f6e099ff53bd17d95050f88bafb17f95ad2316072f9cc6e9f" timestamp="1795832164" url="https://secretnarwhal.github.io/phoneagent-fdroid/repo" version="20002">
 		<description>Releases of PhoneAgent, a Material 3 Android app that runs coding agents in a Linux userland on your phone.</description>
 	</repo>
 	<application id="com.secretnarwhal.phoneagent">
 		<id>com.secretnarwhal.phoneagent</id>
 		<added>2026-11-27</added>
-		<lastupdated>2026-11-27</lastupdated>
-		<name>PhoneAgent</name>
+		<lastupdated>2026-11-28</lastupdated>
+		<name>phoneAgent</name>
 		<summary>Run Claude Code, Codex, and OpenCode in a real Linux terminal on your phone</summary>
-		<desc>&lt;p&gt;Your phone is an ARM64 Linux computer that spends most of its day running chat apps. PhoneAgent gives it a real job: it unpacks Alpine or Debian Linux inside the app and opens a terminal where &lt;b&gt;Claude Code&lt;/b&gt;, &lt;b&gt;Codex&lt;/b&gt;, and &lt;b&gt;OpenCode&lt;/b&gt; can read your code, edit files, run the tests, and tell you what broke. You don't need root, Termux, or a computer.&lt;/p&gt;
+		<desc>&lt;p&gt;Your phone is an ARM64 Linux computer that spends most of its day running chat apps. phoneAgent gives it a real job: it unpacks Alpine or Debian Linux inside the app and opens a terminal where &lt;b&gt;Claude Code&lt;/b&gt;, &lt;b&gt;Codex&lt;/b&gt;, and &lt;b&gt;OpenCode&lt;/b&gt; can read your code, edit files, run the tests, and tell you what broke. You don't need root, Termux, or a computer.&lt;/p&gt;
 
-&lt;p&gt;Ask an agent to fix a failing test while you're on the bus, then put the phone away. Sessions run in a foreground service, so they keep working with the screen off, and PhoneAgent sends a notification when an agent finishes or needs an answer from you.&lt;/p&gt;
+&lt;p&gt;Ask an agent to fix a failing test while you're on the bus, then put the phone away. Sessions run in a foreground service, so they keep working with the screen off, and phoneAgent sends a notification when an agent finishes or needs an answer from you.&lt;/p&gt;
 
 &lt;p&gt;The interface follows Material 3 and takes its colors from your wallpaper.&lt;/p&gt;
 
 &lt;p&gt;&lt;b&gt;What you get&lt;/b&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;b&gt;Coding agents in one tap.&lt;/b&gt; Pick an agent and PhoneAgent installs it the first time you open it, with the installer output right there in the terminal. You sign in inside each CLI; PhoneAgent never sees your provider credentials.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Coding agents in one tap.&lt;/b&gt; Pick an agent and phoneAgent installs it the first time you open it, with the installer output right there in the terminal. You sign in inside each CLI; phoneAgent never sees your provider credentials.&lt;/li&gt;
 &lt;li&gt;&lt;b&gt;A real Linux shell.&lt;/b&gt; Alpine (or Debian, for programs that need glibc) comes from a pinned rootfs whose SHA-256 digest is checked before anything is unpacked, and git, curl, ripgrep, Python, and Node are installed on demand. npm test, pytest, and a static ffmpeg build all run the way they would on a server.&lt;/li&gt;
 &lt;li&gt;&lt;b&gt;A terminal you can use with your thumbs.&lt;/b&gt; Swipe typing works, links open with a tap, and a key bar above the keyboard adds Esc, Tab, arrows, paste, and one-shot Ctrl and Alt.&lt;/li&gt;
 &lt;li&gt;&lt;b&gt;Your projects.&lt;/b&gt; Create a folder, clone any HTTPS or SSH Git URL, or sign in to GitHub and pick one of your repositories.&lt;/li&gt;
 &lt;li&gt;&lt;b&gt;Up to four sessions at once&lt;/b&gt;, say Claude Code in one project and Codex in another, each with its own notification.&lt;/li&gt;
 &lt;li&gt;&lt;b&gt;A file browser&lt;/b&gt; for checking what the agents changed, with text previews and a button that copies any folder to your Downloads.&lt;/li&gt;
 &lt;li&gt;&lt;b&gt;A lock.&lt;/b&gt; An optional password protects the app, and the workspace locks itself after 15 minutes in the background.&lt;/li&gt;
-&lt;li&gt;&lt;b&gt;Optional USB access from a computer.&lt;/b&gt; Pair the open-source phoneagent command-line tool to get an SSH shell on the phone, copy files, forward ports, or run one command on several phones. It's off by default, listens only on the phone's loopback (reached through adb), and accepts only computers paired with your PhoneAgent password.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Optional USB access from a computer.&lt;/b&gt; Pair the open-source phoneagent command-line tool to get an SSH shell on the phone, copy files, forward ports, or run one command on several phones. It's off by default, listens only on the phone's loopback (reached through adb), and accepts only computers paired with your phoneAgent password.&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;p&gt;&lt;b&gt;Things to know&lt;/b&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;PhoneAgent needs an ARM64 (arm64-v8a) phone running Android 7.0 or newer.&lt;/li&gt;
+&lt;li&gt;phoneAgent needs an ARM64 (arm64-v8a) phone running Android 7.0 or newer.&lt;/li&gt;
 &lt;li&gt;The Linux distribution, its packages, and the agents download from their upstream servers when you first use them; mirrors are available in Settings for networks that can't reach those servers. Claude Code and Codex need accounts with their providers. Claude Code is proprietary, while Codex (Apache-2.0), OpenCode, and the shell are free software.&lt;/li&gt;
 &lt;li&gt;Android's app sandbox is the only security boundary. PRoot emulates user IDs but gives no kernel isolation, so don't run code you don't trust.&lt;/li&gt;
 &lt;/ul&gt;
@@ -43,7 +43,22 @@
 		<changelog>https://github.com/secretnarwhal/phoneagent/commits/main</changelog>
 		<author>secretnarwhal</author>
 		<marketversion></marketversion>
-		<marketvercode>11</marketvercode>
+		<marketvercode>12</marketvercode>
+		<package>
+			<version>1.4.0</version>
+			<versioncode>12</versioncode>
+			<apkname>com.secretnarwhal.phoneagent_12.apk</apkname>
+			<hash type="sha256">13cf1e3c6b71c18a8753326966dfd2c470e266e3a0e1502e0a67a7d085f703b8</hash>
+			<size>11978628</size>
+			<sdkver>24</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-11-28</added>
+			<sig>03b3659da690dd862ddfe70af0ff6db2</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,SYSTEM_ALERT_WINDOW,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.secretnarwhal.phoneagent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="28" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a</nativecode>
+		</package>
 		<package>
 			<version>1.3.0</version>
 			<versioncode>11</versioncode>
