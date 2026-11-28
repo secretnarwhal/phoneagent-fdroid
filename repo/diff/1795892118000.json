@@ -1,0 +1,82 @@
+{
+  "repo": {
+    "timestamp": 1795894586000
+  },
+  "packages": {
+    "com.secretnarwhal.phoneagent": {
+      "metadata": {
+        "lastUpdated": 1795894571000
+      },
+      "versions": {
+        "a653c38600f5715d1456b390a8ef687e87984ba3198a8fd5f98b47de617edcb2": null,
+        "271b3ea96adf6014902e392f41befa006a797e25ab4d4d6927d39a14b11e229a": {
+          "added": 1795894571000,
+          "file": {
+            "name": "/com.secretnarwhal.phoneagent_21.apk",
+            "sha256": "271b3ea96adf6014902e392f41befa006a797e25ab4d4d6927d39a14b11e229a",
+            "size": 12173784
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.9.1",
+            "versionCode": 21,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "932114dd5e088e4783859790c0bc40b09d5ce45ddaf6601a3ee6c0b8512c22f4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.SYSTEM_ALERT_WINDOW"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "com.secretnarwhal.phoneagent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
