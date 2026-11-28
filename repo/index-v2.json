@@ -14,7 +14,7 @@
       }
     },
     "address": "https://secretnarwhal.github.io/phoneagent-fdroid/repo",
-    "timestamp": 1795886572000,
+    "timestamp": 1795892118000,
     "categories": {
       "Development": {
         "name": {
@@ -38,7 +38,7 @@
         ],
         "changelog": "https://github.com/secretnarwhal/phoneagent/commits/main",
         "issueTracker": "https://github.com/secretnarwhal/phoneagent/issues",
-        "lastUpdated": 1795886558000,
+        "lastUpdated": 1795892104000,
         "license": "MIT",
         "sourceCode": "https://github.com/secretnarwhal/phoneagent",
         "screenshots": {
@@ -82,6 +82,73 @@
         "preferredSigner": "932114dd5e088e4783859790c0bc40b09d5ce45ddaf6601a3ee6c0b8512c22f4"
       },
       "versions": {
+        "cab2cf5fadd36686f859393a79d6d89937d213388d0d38ca7d1b9617eb475265": {
+          "added": 1795892104000,
+          "file": {
+            "name": "/com.secretnarwhal.phoneagent_20.apk",
+            "sha256": "cab2cf5fadd36686f859393a79d6d89937d213388d0d38ca7d1b9617eb475265",
+            "size": 12167760
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.9.0",
+            "versionCode": 20,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "932114dd5e088e4783859790c0bc40b09d5ce45ddaf6601a3ee6c0b8512c22f4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.SYSTEM_ALERT_WINDOW"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "com.secretnarwhal.phoneagent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          }
+        },
         "caf5427628384143681774eecc1d7b738095fabad0c3ff422e510b704aaae8d9": {
           "added": 1795886558000,
           "file": {
@@ -162,73 +229,6 @@
             ],
             "versionName": "1.8.1",
             "versionCode": 18,
-            "usesSdk": {
-              "minSdkVersion": 24,
-              "targetSdkVersion": 36
-            },
-            "signer": {
-              "sha256": [
-                "932114dd5e088e4783859790c0bc40b09d5ce45ddaf6601a3ee6c0b8512c22f4"
-              ]
-            },
-            "usesPermission": [
-              {
-                "name": "android.permission.INTERNET"
-              },
-              {
-                "name": "android.permission.ACCESS_NETWORK_STATE"
-              },
-              {
-                "name": "android.permission.FOREGROUND_SERVICE"
-              },
-              {
-                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
-              },
-              {
-                "name": "android.permission.POST_NOTIFICATIONS"
-              },
-              {
-                "name": "android.permission.VIBRATE"
-              },
-              {
-                "name": "android.permission.WAKE_LOCK"
-              },
-              {
-                "name": "android.permission.SYSTEM_ALERT_WINDOW"
-              },
-              {
-                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
-              },
-              {
-                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
-              },
-              {
-                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
-                "maxSdkVersion": 28
-              },
-              {
-                "name": "com.secretnarwhal.phoneagent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-              },
-              {
-                "name": "android.permission.READ_EXTERNAL_STORAGE",
-                "maxSdkVersion": 28
-              }
-            ]
-          }
-        },
-        "eace949cf34f0c6cee86e1f227d6a614eba6933788a3e10f1691d966ccfee677": {
-          "added": 1795852272000,
-          "file": {
-            "name": "/com.secretnarwhal.phoneagent_17.apk",
-            "sha256": "eace949cf34f0c6cee86e1f227d6a614eba6933788a3e10f1691d966ccfee677",
-            "size": 12020808
-          },
-          "manifest": {
-            "nativecode": [
-              "arm64-v8a"
-            ],
-            "versionName": "1.8.0",
-            "versionCode": 17,
             "usesSdk": {
               "minSdkVersion": 24,
               "targetSdkVersion": 36
